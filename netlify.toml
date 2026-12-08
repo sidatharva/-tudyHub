@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# The app uses hash routes (#/learn/...), so refresh works everywhere.
+# This fallback also covers any direct path request.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
