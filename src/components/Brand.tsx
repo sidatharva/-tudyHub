@@ -80,3 +80,26 @@ export function Splash() {
     </div>
   );
 }
+
+/** Site owner details shown in the footer. Edit here. Leave email empty to hide it. */
+export const OWNER = {
+  instagramHandle: "sid_atharva",
+  instagramUrl: "https://www.instagram.com/sid_atharva",
+  email: "",
+};
+
+export function SiteFooter() {
+  return (
+    <footer className="site-footer">
+      <span className="footer-brand">
+        <Logo size={20} /> <Wordmark />
+      </span>
+      <span className="footer-links">
+        <a href={OWNER.instagramUrl} target="_blank" rel="noopener noreferrer">
+          Instagram @{OWNER.instagramHandle}
+        </a>
+        {OWNER.email && <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>}
+      </span>
+    </footer>
+  );
+}

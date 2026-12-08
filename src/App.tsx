@@ -6,21 +6,18 @@
  *   #/learn[/topicId]      Study Workspace
  *   #/pyq                  PYQ Library
  *   #/practice[/unit|subject/id]  Practice Centre
- *   #/revision             Revision Centre
- *   #/analytics            Progress Analytics
  *   #/settings[/tab]       Settings
  */
 import { useEffect, useState } from "react";
-import { LayoutDashboard, Library, BookOpenText, FileQuestion, ListChecks, RefreshCcw, BarChart3, Settings as SettingsIcon, Menu, X, Moon, Sun } from "lucide-react";
+import { LayoutDashboard, Library, BookOpenText, FileQuestion, ListChecks, Settings as SettingsIcon, Menu, X, Moon, Sun } from "lucide-react";
 import { AppProvider, navigate, subjectStats, useApp } from "./store/AppState";
 import Dashboard, { Subjects } from "./components/Dashboard";
 import Workspace from "./components/Workspace";
 import PyqLibrary from "./components/PyqLibrary";
-import { Practice, Revision } from "./components/Practice";
-import Analytics from "./components/Analytics";
+import { Practice } from "./components/Practice";
 import Settings from "./components/Settings";
 import { Bar } from "./components/ui";
-import { Logo, Splash, Wordmark } from "./components/Brand";
+import { Logo, SiteFooter, Splash, Wordmark } from "./components/Brand";
 
 const NAV = [
   { id: "", label: "Dashboard", icon: LayoutDashboard },
@@ -28,8 +25,6 @@ const NAV = [
   { id: "learn", label: "Study Workspace", icon: BookOpenText },
   { id: "pyq", label: "PYQ Library", icon: FileQuestion },
   { id: "practice", label: "Practice Centre", icon: ListChecks },
-  { id: "revision", label: "Revision Centre", icon: RefreshCcw },
-  { id: "analytics", label: "Progress Analytics", icon: BarChart3 },
   { id: "settings", label: "Settings", icon: SettingsIcon },
 ];
 const MOBILE_TABS = ["", "learn", "pyq", "practice"];
@@ -70,7 +65,7 @@ function Shell() {
         >
           {catalog.subjects.map((s) => (
             <option key={s.id} value={s.id}>
-              {s.code} · {s.name}
+              {s.name}
               {s.units.length === 0 ? " (not loaded)" : ""}
             </option>
           ))}
@@ -88,7 +83,7 @@ function Shell() {
       <div className="sidebar-foot">
         <div className="side-progress">
           <div className="side-progress-row">
-            <span>{subject.code}</span>
+            <span>{subject.name}</span>
             <strong>{st.percent}%</strong>
           </div>
           <Bar value={st.percent} label="Subject progress" />
@@ -116,7 +111,7 @@ function Shell() {
             <Logo size={28} />
           </a>
           <span className="topbar-title">{current.label}</span>
-          <span className="chip">{subject.code}</span>
+          <span className="chip">{subject.name}</span>
         </header>
         <main id="content">
           {page === "" && <Dashboard />}
@@ -124,8 +119,6 @@ function Shell() {
           {page === "learn" && <Workspace />}
           {page === "pyq" && <PyqLibrary />}
           {page === "practice" && <Practice />}
-          {page === "revision" && <Revision />}
-          {page === "analytics" && <Analytics />}
           {page === "settings" && <Settings />}
           {!NAV.some((n) => n.id === page) && (
             <div className="page">
@@ -134,6 +127,7 @@ function Shell() {
             </div>
           )}
         </main>
+        <SiteFooter />
       </div>
       <nav className="tabbar only-mobile" aria-label="Quick navigation">
         {NAV.filter((n) => MOBILE_TABS.includes(n.id)).map(({ id, label, icon: Icon }) => (

@@ -16,7 +16,6 @@ export function SubjectCard({ s }: { s: Subject }) {
   return (
     <article className={`subject-card ${s.id === current.id ? "is-current" : ""}`}>
       <div className="subject-card-top">
-        <span className="code">{s.code}</span>
         {s.id === current.id && <span className="chip chip-accent">Current</span>}
         {s.status === "completed" && <span className="chip">Completed</span>}
       </div>
@@ -95,7 +94,7 @@ export default function Dashboard() {
           <p className="eyebrow">{subject.semester || subject.university}</p>
           <h1>{greeting()} 👋</h1>
           <p className="hero-sub">
-            You're studying <strong>{subject.name}</strong> <span className="code">{subject.code}</span>
+            You're studying <strong>{subject.name}</strong>
           </p>
           <div className="hero-actions">
             {lastRef ? (
@@ -164,9 +163,6 @@ export default function Dashboard() {
         <section className="card">
           <div className="card-head">
             <h2>Unit progress</h2>
-            <a href="#/analytics" className="link">
-              Analytics <ArrowRight size={14} />
-            </a>
           </div>
           {subject.units.length === 0 && <p className="muted">No units loaded for this subject.</p>}
           <ul className="unit-progress">
@@ -231,9 +227,6 @@ export default function Dashboard() {
         <section className="card">
           <div className="card-head">
             <h2>Revision suggestions</h2>
-            <a href="#/revision" className="link">
-              Revision Centre <ArrowRight size={14} />
-            </a>
           </div>
           {suggestions.length === 0 ? (
             <p className="muted small">Nothing due. Weak topics (quiz under 60% or marked "needs revision") and completed topics you haven't opened for 5+ days show up here.</p>

@@ -632,3 +632,12 @@ td.low { color: var(--warn); font-weight: 700; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @keyframes load { to { width: 100%; } }
 @keyframes glow-spin { to { transform: rotate(360deg); } }
+
+/* footer */
+.site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; max-width: 1240px; margin: 0 auto; padding: 18px 36px 28px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+.footer-brand { display: inline-flex; align-items: center; gap: 8px; }
+.footer-brand .wordmark { font-size: 0.95rem; }
+.footer-links { display: inline-flex; flex-wrap: wrap; gap: 16px; }
+.footer-links a { color: var(--text-2); font-weight: 600; }
+.footer-links a:hover { color: var(--accent); }
+@media (max-width: 900px) { .site-footer { padding: 16px 16px 90px; } }

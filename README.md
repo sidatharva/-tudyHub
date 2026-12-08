@@ -30,7 +30,7 @@ src/
 │  ├─ Workspace.tsx          study workspace (topic navigator, chapter, contents panel)
 │  ├─ LessonRenderer.tsx     draws any lesson as an 8-part chapter
 │  ├─ diagrams.tsx           SVG diagram library (notebook and exam styles)
-│  ├─ Quiz.tsx, Practice.tsx, PyqLibrary.tsx, Analytics.tsx, Settings.tsx
+│  ├─ Quiz.tsx, Practice.tsx, PyqLibrary.tsx, Settings.tsx
 │  └─ ui.tsx                 markdown renderer, diagram figure, badges
 ├─ App.tsx                   page frame and navigation
 └─ styles.css                design system (light and dark themes)

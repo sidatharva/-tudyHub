@@ -18,6 +18,9 @@ import type { PYQRecord } from "./types";
  *    source PDF to see them.
  *  - Questions on topics outside PCC-252-CSC (trie, indexing, file organisation,
  *    skip list, Huffman tree) were left out.
+ *  - DBMS (added 2026-12-08): no PCC-251-CSC paper exists yet. Questions come from four SPPU papers for
+ *    310241 Database Management Systems (2019 pattern, TE Computer): end-sem Nov/Dec 2024, May/Jun 2025,
+ *    Nov/Dec 2025 and in-sem Aug 2025. Recovery, timestamp, distributed and XML questions were left out.
  *  - Archive used: sppupyqs.pages.dev (PDFs served from sppu-pyqs.albatrossc.workers.dev).
  *    Not opened yet: 210252 end-sem 2022–2023 and in-sem Feb 2023 / Mar 2024 papers.
  */
@@ -1651,6 +1654,725 @@ export const pyqBank: PYQRecord[] = [
     "note": "From the SPPU 2019-pattern paper for 210252 Data Structures and Algorithms, the predecessor of PCC-252-CSC with overlapping units. No PCC-252-CSC paper was available online as of Dec 2026.",
     "topicId": "ads-u1-t7",
     "marks": 4,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q1a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What is functional dependency? Explain its use in database design. Consider the following schema. Student (RollNo, Branch_Code, Marks_Obtained, Exam_Name, Total_Marks) Identify the functional dependencies and check whether the given schema is in 3NF or not. If not justify and convert the schema into 3NF.",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q1 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q1 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t5",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q1b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "REPEATED PYQ",
+    "question": "Elaborate the significance of codd's rule. Explain 12 rules proposed by codd's.",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q1 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q1 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q1 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q2 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t1",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q2a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What is decomposition? Explain the desirable properties of decomposition? Consider the relation F (FN, PN, C, D) with the following Functional Dependencies : FD1: FN, PN ->C FD2: C ->D FD3: D -> F If F is decomposed into Fl(FN, PN ,C) and F2(C, D). Check decomposition is lossless or lossy?",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q2 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q2 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t4",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q2b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "Explain why database normalization is required for good relational database design. Explain with example requirements of different normal forms like 1NF, 2NF and 3NF.",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q2 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q2 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t5",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q3a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u4",
+    "label": "VERIFIED PYQ",
+    "question": "What is conflict serializability? Check following schedule is conflict serializable or not? Also, explain the concept of conflict equivalent schedule. [Schedule of T1-T4 with operations R(X), R(Z), W(X), R(Y), W(Y), W(X), W(Y), W(Z) given in paper; column alignment not recoverable from PDF text.]",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q3 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q3 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u4-t2",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q3b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u4",
+    "label": "REPEATED PYQ",
+    "question": "When do deadlocks happen, how to prevent them, and how to recover if deadlock takes place?",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q3 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q3 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q3 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q4 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u4-t5",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q4b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u4",
+    "label": "VERIFIED PYQ",
+    "question": "Explain two phase locking protocol. Consider the following two transactions : T31: read(A); read(B); if A = 0 then B:=B+1; Write (B) T32: read(B); read(A); if B=0 then A: =A+1; write (A). Add lock and unlock instructions to transactions T31 and T32, so that they observe the two phase locking protocol. Can the execution of these transactions result in a deadlock?",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q4 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q4 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u4-t5",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q5a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "VERIFIED PYQ",
+    "question": "State and explain the concept of CAP theorem and BASE properties with example.",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q5 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q5 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t3",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q5b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "REPEATED PYQ",
+    "question": "Explain the NOSQL database types with examples and write down the real time applications.",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q5 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q5 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q5 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t1",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q6a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "REPEATED PYQ",
+    "question": "Explain Structured, Semi-structured and Unstructured data types with examples.",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q6 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q6 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q6 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q6 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t1",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2025-q6b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "VERIFIED PYQ",
+    "question": "Describe the following operations with MongoDB syntax : i) Map- Reduce ii) Aggregation pipeline",
+    "session": "Nov/Dec 2025 End-sem",
+    "questionNo": "Q6 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2025 ([6583]-42) — Nov-Dec 2025 endsem, Q6 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t5",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q1a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What is the impact of insert, update and delete anomaly on overall design of database? How normalization is used to remove these anomalies?",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q1 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q1 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t3",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q2a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What are the desirable properties of decomposition? Explain it with example.",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q2 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q2 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t4",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q2b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "Explain partial, full and transitive dependency with examples.",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q2 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q2 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t4",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q4a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u4",
+    "label": "VERIFIED PYQ",
+    "question": "What is conflict serializability? How to check schedule is conflict serializable schedule? Explain with one example.",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q4 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q4 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u4-t2",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q4b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u4",
+    "label": "VERIFIED PYQ",
+    "question": "Explain two phase locking protocol. Consider the following two transactions. T1 : read (A); read (B); if A = 0 then B : = B + 1; Write (B). T2 : read (B); read (A); if B = 0 then A : = A + 1; Write (A). Add lock and unlock instructions to transactions T1 and T2, so that they observe the two phase locking protocol. Can the execution of these transactions result in a deadlock?",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q4 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q4 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u4-t5",
+    "marks": 9,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q5a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "REPEATED PYQ",
+    "question": "Explain the CAP theorem referred during the development of any distributed application.",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q5 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q5 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      },
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q5 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t3",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-mj2025-q6b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "VERIFIED PYQ",
+    "question": "List the different NOSQL data models. Explain following NOSQL database types with examples. i) Column-oriented ii) Document-oriented",
+    "session": "May/Jun 2025 End-sem",
+    "questionNo": "Q6 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem May-Jun 2025 ([6403]-35) — May-Jun 2025 endsem, Q6 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_may_jun_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t1",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-es-nd2024-q1a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What is the impact of insert, update & delete anomaly on overall design of database? How is normalization used to remove these anomalies? Explain with suitable example.",
+    "session": "Nov/Dec 2024 End-sem",
+    "questionNo": "Q1 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q1 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t3",
+    "marks": 8,
+    "year": 2024
+  },
+  {
+    "id": "sppu-dbms-es-nd2024-q1b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What is functional dependency? Explain its use in database design. Consider the instance of the relation Market (MarketName, Product, Stock): (S1, Toothpaste, 14), (S1, Biscuits, 8), (S1, Shampoo, 8), (S2, Toothpaste, 30), (M1, Chocolates, 50), (M2, Cakes, 14). Identify the functional dependencies that can be found in the given instance.",
+    "session": "Nov/Dec 2024 End-sem",
+    "questionNo": "Q1 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q1 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t4",
+    "marks": 9,
+    "year": 2024
+  },
+  {
+    "id": "sppu-dbms-es-nd2024-q2b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "What is decomposition? Explain the desirable properties of decomposition? Consider the relation F (FN, PN, C, D) with the following Functional Dependencies: FD1: FN, PN -> C FD2: C -> D FD3: D -> F If Fig is decomposed into F1(FN, PN, C) and F2(C, D). Check decomposition is lossless or lossy?",
+    "session": "Nov/Dec 2024 End-sem",
+    "questionNo": "Q2 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q2 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t4",
+    "marks": 9,
+    "year": 2024
+  },
+  {
+    "id": "sppu-dbms-es-nd2024-q3b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u4",
+    "label": "VERIFIED PYQ",
+    "question": "What is need of lock in DBMS? Explain shared lock and exclusive lock with the help of example.",
+    "session": "Nov/Dec 2024 End-sem",
+    "questionNo": "Q3 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q3 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u4-t5",
+    "marks": 9,
+    "year": 2024
+  },
+  {
+    "id": "sppu-dbms-es-nd2024-q5b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u5",
+    "label": "VERIFIED PYQ",
+    "question": "Explain how NOSQL databases are different than relational databases? Describe in detail the column NOSQL data model with example.",
+    "session": "Nov/Dec 2024 End-sem",
+    "questionNo": "Q5 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS End-Sem Nov-Dec 2024 ([6353]-35) — Nov-Dec 2024 endsem, Q5 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/endsem_nov_dec_2024_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u5-t2",
+    "marks": 9,
+    "year": 2024
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q1a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u1",
+    "label": "VERIFIED PYQ",
+    "question": "For the database system to be usable, it must retrieve data efficiently. The need of efficiency has led designers to use complex data structures to represent data in the database. Developers hide this complexity from the database system users through several levels of abstraction. Explain those levels of abstraction in detail.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q1 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q1 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u1-t2",
+    "marks": 5,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q1b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u1",
+    "label": "VERIFIED PYQ",
+    "question": "What is Specialization and generalization in Extended E-R diagram? What is the difference between them? Why do we not display the difference in schema diagram?",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q1 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q1 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u1-t6",
+    "marks": 6,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q1c",
+    "subjectId": "dbms",
+    "unitId": "dbms-u1",
+    "label": "VERIFIED PYQ",
+    "question": "Explain with example what is physical data independence. Also explain its importance.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q1 c)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q1 c)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u1-t2",
+    "marks": 4,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q2a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u1",
+    "label": "VERIFIED PYQ",
+    "question": "Draw the neat diagram of Database System Structure and explain its components in detail.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q2 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q2 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u1-t3",
+    "marks": 8,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q2b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u1",
+    "label": "VERIFIED PYQ",
+    "question": "A post office has few postmen who go every day to distribute letter. Every morning post office receives a large number of registered letters. the post office intends to create a database to keep track of these letters. i) Every letter has a sender, an origin post office from where it was sent, a destination post office to which it is to be sent, a date of registration, date of arrival at destination post office, receiver and a status. ii) Every sender has a name, an address. iii) Every receiver has a name, an address. iv) Every postman has a designated area where he delivers letters. v) The area consists of a set of streets under the jurisdiction of the post office. vi) Every street consists of a set of buildings. vii) Every building has number and may be name. It may be housing more than one family. viii) The status of the letter can be not yet taken for delivery, delivered, address not available, address not known, addressee did not accept the letter, redirected to the address of address and sent to the sender. Identify the relationship among the entities along with the mapping cardinalities, keys in the E.R. diagram. Construct appropriate tables for E-R diagram designed with above requirements",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q2 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q2 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u1-t5",
+    "marks": 7,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q3a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u2",
+    "label": "VERIFIED PYQ",
+    "question": "Consider the following schemas Emp(Emp_no, Emp_name, Dept_no) Dept(Dept_no, Dept_name) Address(Dept_name, Dept_location) Write SQL queries for the following i) Display the location of department where employee 'Ram' is working. ii) Create a view to store total no of employees working in each department in ascending order iii) Find the name of the department in which no employee is working.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q3 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q3 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u2-t3",
+    "marks": 6,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q3b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u3",
+    "label": "VERIFIED PYQ",
+    "question": "Explain the concept of Referential and Entity Integrity constraint with example.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q3 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q3 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u3-t2",
+    "marks": 5,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q3c",
+    "subjectId": "dbms",
+    "unitId": "dbms-u2",
+    "label": "VERIFIED PYQ",
+    "question": "Explain cursor in SQL with example.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q3 c)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q3 c)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u2-t8",
+    "marks": 4,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q4a",
+    "subjectId": "dbms",
+    "unitId": "dbms-u2",
+    "label": "VERIFIED PYQ",
+    "question": "What is trigger? How to create it? Discuss various types of triggers.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q4 a)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q4 a)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u2-t8",
+    "marks": 5,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q4b",
+    "subjectId": "dbms",
+    "unitId": "dbms-u2",
+    "label": "VERIFIED PYQ",
+    "question": "Write a PL/SQL block of code which accepts the rollno from user. The attendance of rollno entered by user will be checked in student_attendance (RollNo, Attendance) table and display on the screen.",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q4 b)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q4 b)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27).",
+    "topicId": "dbms-u2-t7",
+    "marks": 5,
+    "year": 2025
+  },
+  {
+    "id": "sppu-dbms-is-aug2025-q4c",
+    "subjectId": "dbms",
+    "unitId": "dbms-u2",
+    "label": "VERIFIED PYQ",
+    "question": "What is sequence? How to create and use sequence in SQL?",
+    "session": "Aug 2025 In-sem",
+    "questionNo": "Q4 c)",
+    "sources": [
+      {
+        "name": "SPPU TE DBMS In-Sem Aug 2025 ([6579]-325) — Aug 2025 insem, Q4 c)",
+        "url": "https://sppu-pyqs.albatrossc.workers.dev/papers/computer-engineering/te/2019_pattern/database_management_systems_ce/insem_aug_2025_ce_dmsc_2019p.pdf",
+        "paperCourse": "310241 Database Management Systems (2019 pattern, TE Computer)"
+      }
+    ],
+    "note": "From the SPPU 2019-pattern TE Computer paper for 310241 Database Management Systems, the predecessor of PCC-251-CSC. No PCC-251-CSC paper exists yet (course effective 2026-27). Not mapped to a specific topic.",
+    "marks": 5,
     "year": 2025
   }
 ];

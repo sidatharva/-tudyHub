@@ -6,8 +6,12 @@
  * User content overrides built-in content with the same id.
  */
 import { subjects as builtInSubjects } from "./syllabus";
-import { lessons as builtInLessons } from "./content";
+import { lessons as adsLessons } from "./content";
+import { dbmsLessons } from "./content-dbms";
 import { pyqBank as builtInPyqs } from "./pyqs";
+
+/** Add each new subject's lesson file here. */
+const builtInLessons = { ...adsLessons, ...dbmsLessons };
 import type { ContentPack, Lesson, PYQLabel, PYQRecord, Subject, Unit } from "./types";
 
 const USER_CONTENT_KEY = "study-classroom-content-v1";

@@ -1,12 +1,12 @@
-/** Practice Centre (topic quizzes, unit tests, subject test) and Revision Centre. */
+/** Practice Centre (topic quizzes, unit tests, subject test). */
 import { useMemo } from "react";
-import { ArrowLeft, ClipboardCheck, GraduationCap, RefreshCcw, AlertTriangle, ArrowRight } from "lucide-react";
+import { ArrowLeft, ClipboardCheck, GraduationCap } from "lucide-react";
 import { flatTopics } from "../data/repository";
 import type { Lesson, Subject } from "../data/types";
 import { navigate, useApp } from "../store/AppState";
-import { isWeak, latestTopicQuiz, statusOf } from "../store/progress";
+import { latestTopicQuiz, statusOf } from "../store/progress";
 import Quiz, { TaggedQuestion } from "./Quiz";
-import { Inline, StatusBadge, timeAgo, unitStyle } from "./ui";
+import { StatusBadge, timeAgo, unitStyle } from "./ui";
 
 function questionsFor(subject: Subject, lessons: Record<string, Lesson>, unitId?: string): TaggedQuestion[] {
   return flatTopics(subject)
@@ -117,92 +117,6 @@ export function Practice() {
           </tbody>
         </table>
       </div>
-    </div>
-  );
-}
-
-export function Revision() {
-  const { catalog, subject, progress } = useApp();
-  const topics = flatTopics(subject);
-  const weak = topics.filter((t) => isWeak(progress, t.id));
-  return (
-    <div className="page">
-      <header className="page-head">
-        <h1>Revision Centre</h1>
-        <p className="muted">Weak topics first, then a one-page revision sheet per unit.</p>
-      </header>
-
-      <section className="card">
-        <h2>
-          <AlertTriangle size={18} /> Needs attention ({weak.length})
-        </h2>
-        {weak.length === 0 ? (
-          <p className="muted small">No weak topics. A topic is listed here when you mark it "Needs revision" or score under 60% on its quiz or in a unit test.</p>
-        ) : (
-          <ul className="mini-list">
-            {weak.map((t) => {
-              const q = latestTopicQuiz(progress, t.id);
-              return (
-                <li key={t.id}>
-                  <a href={`#/learn/${t.id}`}>{t.title}</a>
-                  <span className="muted small">
-                    {statusOf(progress, t.id) === "needs-revision" ? "Marked for revision" : ""}
-                    {q ? ` · quiz ${q.correct}/${q.total}` : ""}
-                  </span>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-
-      {subject.units.map((u) => (
-        <section key={u.id} className="card rev-unit" style={unitStyle(u)}>
-          <h2>
-            <span className="unit-swatch" /> {u.title}
-          </h2>
-          {u.caseStudy && (
-            <p className="muted small">
-              <strong>Case study:</strong> {u.caseStudy}
-            </p>
-          )}
-          <div className="rev-topics">
-            {u.topics.map((t) => {
-              const l = catalog.lessons[t.id];
-              const points = l?.revision?.points || l?.definitions?.map((d) => `**${d.term}:** ${d.definition}`) || [];
-              return (
-                <div key={t.id} className="rev-topic">
-                  <div className="rev-topic-head">
-                    <a href={`#/learn/${t.id}`}>{t.title}</a>
-                    <StatusBadge status={statusOf(progress, t.id)} />
-                  </div>
-                  {points.length > 0 ? (
-                    <ul>
-                      {points.slice(0, 6).map((p, i) => (
-                        <li key={i}>
-                          <Inline text={p} />
-                        </li>
-                      ))}
-                    </ul>
-                  ) : (
-                    <p className="muted small">
-                      No revision summary yet —{" "}
-                      <a href={`#/learn/${t.id}`}>
-                        open the notes <ArrowRight size={12} />
-                      </a>
-                    </p>
-                  )}
-                  {l?.revision?.memoryTricks?.[0] && (
-                    <p className="trick">
-                      <RefreshCcw size={13} /> <Inline text={l.revision.memoryTricks[0]} />
-                    </p>
-                  )}
-                </div>
-              );
-            })}
-          </div>
-        </section>
-      ))}
     </div>
   );
 }

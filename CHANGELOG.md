@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0 — 2026-12-08
+- Removed the Progress Analytics and Revision Centre pages. The dashboard keeps its revision suggestions and weak-topic lists.
+- Subjects are shown by name instead of course code in the sidebar, top bar, subject cards, workspace and PYQ Library.
+
+## 2.1.0 — 2026-12-08
+- Added DBMS (PCC-251-CSC): 5 units, 31 topics and lessons with notes, quizzes and expected questions (`src/data/content-dbms.ts`).
+- Added 34 DBMS university PYQs from four SPPU 310241 DBMS (2019 pattern) papers, with source links.
+- Added a site footer with an Instagram link. The owner details live in `src/components/Brand.tsx` (OWNER).
+
 ## 2.0.2 — 2026-12-08
 - New $tudyHub brand: an animated gradient "$" logo, a "$tudy" + "Hub" wordmark and a matching browser-tab icon.
 - Added a launch splash screen. It plays once per browser session; click it or press any key to skip.

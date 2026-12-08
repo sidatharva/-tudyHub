@@ -74,6 +74,12 @@ export default function PyqLibrary() {
               <strong>210252 Data Structures and Algorithms (2019 pattern)</strong>. That is the predecessor subject, and its units overlap with ADS. Heap and heap sort aren't in that syllabus, so they have no university questions.
             </p>
           )}
+          {subjectId === "dbms" && (
+            <p>
+              PCC-251-CSC is new (effective 2026-27), so it has no papers yet. The university questions here come from SPPU papers for{" "}
+              <strong>310241 Database Management Systems (2019 pattern, TE Computer)</strong>: end-sem Nov/Dec 2024, May/Jun 2025 and Nov/Dec 2025, and in-sem Aug 2025. Units I–II are covered only by the in-sem paper.
+            </p>
+          )}
         </div>
       </div>
 
@@ -93,7 +99,7 @@ export default function PyqLibrary() {
         <select value={subjectId} onChange={(e) => (setSubjectId(e.target.value), setUnitId(""), setTopicId(""))} aria-label="Subject">
           {catalog.subjects.map((s) => (
             <option key={s.id} value={s.id}>
-              {s.code} — {s.name}
+              {s.name}
             </option>
           ))}
         </select>
@@ -151,7 +157,7 @@ export default function PyqLibrary() {
             q={x}
             showTopic={
               <p className="pyq-topic">
-                {subj?.code} · {unitTitle(x.unitId)}
+                {subj?.name} · {unitTitle(x.unitId)}
                 {x.topicId && (
                   <>
                     {" · "}

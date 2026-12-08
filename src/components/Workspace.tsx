@@ -137,7 +137,7 @@ export default function Workspace() {
             <ListTree size={16} /> Topics
           </button>
           <p className="eyebrow">
-            {topic.subject.code} · {topic.unit.title} · Topic {topic.topicIndex + 1} of {topic.unit.topics.length}
+            {topic.subject.name} · {topic.unit.title} · Topic {topic.topicIndex + 1} of {topic.unit.topics.length}
           </p>
           <h1>{topic.title}</h1>
         </header>

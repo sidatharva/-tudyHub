@@ -167,7 +167,7 @@ function Content() {
         <p className="muted">A content pack holds subjects, lessons and PYQs. Export one to back up your edits or to move them into the source files. Import a pack to add a subject or update lessons without rebuilding the app.</p>
         <div className="btn-row">
           <button className="btn btn-ghost" onClick={() => download(`content-${subject.id}.json`, JSON.stringify(exportContentPack(catalog, subject.id), null, 2))}>
-            <Download size={16} /> Export {subject.code}
+            <Download size={16} /> Export {subject.name}
           </button>
           <button className="btn btn-ghost" onClick={() => download("content-all.json", JSON.stringify(exportContentPack(catalog), null, 2))}>
             <Download size={16} /> Export all subjects
@@ -259,7 +259,7 @@ function Content() {
             {user.subjects.map((s) => (
               <li key={s.id}>
                 <span>
-                  {s.code} {s.name} <span className="muted small">(added in this browser)</span>
+                  {s.name} <span className="muted small">(added in this browser)</span>
                 </span>
                 <button
                   className="icon-btn"
@@ -281,7 +281,7 @@ function Content() {
       <section className="card">
         <h2>Lesson editor</h2>
         <p className="muted small">
-          Edit any {subject.code} lesson as JSON, using the schema in <code>src/data/types.ts</code>. Saved edits override the built-in lesson in this browser. Export a content pack to keep them.
+          Edit any {subject.name} lesson as JSON, using the schema in <code>src/data/types.ts</code>. Saved edits override the built-in lesson in this browser. Export a content pack to keep them.
         </p>
         <div className="btn-row">
           <select
